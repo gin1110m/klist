@@ -1,285 +1,469 @@
-<title>K-POP 少人数ガールズグループ · 1万人以下</title>
+<meta charset="utf-8">
+<title>K-POP 小規模グループ メンバー公式IG · 成人・グループ3万人以下</title>
 <style>
   :root{
     --bg:#f4f3f7; --panel:#ffffff; --panel-2:#faf9fc;
     --text:#191722; --muted:#6d6a7a; --faint:#9a97a8; --line:#e7e4ee;
-    --accent:#d5407a; --accent-soft:rgba(213,64,122,.12); --track:#ece9f2;
-    --c-predebut:#3f9e63; --c-indie:#7d5fe0;
-    --c-show:#4a7fe0; --c-disband:#b78a34; --c-jp:#d55f92; --c-rookie:#8f8aa0;
+    --accent:#d5407a; --track:#ece9f2;
+    --active:#3f9e63; --disband:#b78a34;
     --shadow:0 1px 2px rgba(20,16,34,.05), 0 10px 30px rgba(20,16,34,.06);
   }
   @media (prefers-color-scheme:dark){
     :root{
       --bg:#0e0d13; --panel:#17151e; --panel-2:#1d1a25;
       --text:#ece9f3; --muted:#9a95a8; --faint:#6e6a7c; --line:#272334;
-      --accent:#ff5e97; --accent-soft:rgba(255,94,151,.14); --track:#241f30;
-      --c-predebut:#5cc282; --c-indie:#a184f2;
-      --c-show:#6b97f0; --c-disband:#d0a24c; --c-jp:#ef82ac; --c-rookie:#b0aac0;
+      --accent:#ff5e97; --track:#241f30;
+      --active:#5cc282; --disband:#d0a24c;
       --shadow:0 1px 2px rgba(0,0,0,.3), 0 14px 40px rgba(0,0,0,.4);
     }
   }
   :root[data-theme="light"]{
     --bg:#f4f3f7; --panel:#ffffff; --panel-2:#faf9fc;
     --text:#191722; --muted:#6d6a7a; --faint:#9a97a8; --line:#e7e4ee;
-    --accent:#d5407a; --accent-soft:rgba(213,64,122,.12); --track:#ece9f2;
-    --c-predebut:#3f9e63; --c-indie:#7d5fe0;
-    --c-show:#4a7fe0; --c-disband:#b78a34; --c-jp:#d55f92; --c-rookie:#8f8aa0;
+    --accent:#d5407a; --track:#ece9f2; --active:#3f9e63; --disband:#b78a34;
     --shadow:0 1px 2px rgba(20,16,34,.05), 0 10px 30px rgba(20,16,34,.06);
   }
   :root[data-theme="dark"]{
     --bg:#0e0d13; --panel:#17151e; --panel-2:#1d1a25;
     --text:#ece9f3; --muted:#9a95a8; --faint:#6e6a7c; --line:#272334;
-    --accent:#ff5e97; --accent-soft:rgba(255,94,151,.14); --track:#241f30;
-    --c-predebut:#5cc282; --c-indie:#a184f2;
-    --c-show:#6b97f0; --c-disband:#d0a24c; --c-jp:#ef82ac; --c-rookie:#b0aac0;
+    --accent:#ff5e97; --track:#241f30; --active:#5cc282; --disband:#d0a24c;
     --shadow:0 1px 2px rgba(0,0,0,.3), 0 14px 40px rgba(0,0,0,.4);
   }
 
   *{box-sizing:border-box}
   body{margin:0}
   .wrap{
-    max-width:920px; margin:0 auto; padding:clamp(20px,5vw,52px) clamp(16px,4vw,28px) 72px;
+    max-width:940px; margin:0 auto; padding:clamp(20px,5vw,52px) clamp(16px,4vw,28px) 72px;
     background:var(--bg); color:var(--text);
     font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
     -webkit-font-smoothing:antialiased; min-height:100vh;
   }
   .mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
 
-  header{margin-bottom:clamp(22px,4vw,36px)}
+  header{margin-bottom:clamp(20px,4vw,32px)}
   .eyebrow{
     font:600 12px/1 ui-monospace,"SF Mono",Menlo,monospace;
-    letter-spacing:.22em; text-transform:uppercase; color:var(--accent);
+    letter-spacing:.2em; text-transform:uppercase; color:var(--accent);
     display:flex; align-items:center; gap:10px; margin-bottom:16px;
   }
   .eyebrow::after{content:"";height:1px;flex:1;background:var(--line)}
-  h1{
-    margin:0; font-weight:800; letter-spacing:-.02em;
-    font-size:clamp(28px,6vw,46px); line-height:1.02; text-wrap:balance;
-  }
+  h1{margin:0; font-weight:800; letter-spacing:-.02em;
+    font-size:clamp(25px,5vw,40px); line-height:1.05; text-wrap:balance}
   h1 em{font-style:normal;color:var(--accent)}
-  .sub{
-    margin:14px 0 0; color:var(--muted); font-size:15px; line-height:1.55;
-    display:flex; flex-wrap:wrap; gap:6px 16px; align-items:baseline;
-  }
+  .sub{margin:13px 0 0; color:var(--muted); font-size:14.5px; line-height:1.55;
+    display:flex; flex-wrap:wrap; gap:6px 14px; align-items:baseline}
   .sub b{color:var(--text);font-weight:700}
   .sub .dot{color:var(--faint)}
+  .note{margin:16px 0 0; padding:14px 16px; background:var(--panel-2);
+    border:1px solid var(--line); border-radius:12px;
+    font-size:12.5px; color:var(--muted); line-height:1.65}
+  .note b{color:var(--text)}
 
-  .legend{
-    display:flex; flex-wrap:wrap; gap:8px 16px; margin-top:20px;
-    padding-top:18px; border-top:1px solid var(--line);
-    font-size:12.5px; color:var(--muted);
+  .group{margin-top:30px}
+  a.ghead{
+    text-decoration:none; color:inherit; display:flex; align-items:baseline;
+    gap:10px 12px; flex-wrap:wrap; padding:0 4px 11px; margin-bottom:10px;
+    border-bottom:2px solid var(--line);
   }
-  .legend span{display:inline-flex;align-items:center;gap:7px}
-  .swatch{width:8px;height:8px;border-radius:50%;flex:none}
+  a.ghead:hover .gname{color:var(--accent)}
+  a.ghead:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .gname{font-weight:800; font-size:19px; letter-spacing:-.01em; transition:color .15s}
+  .gname .gko{font-weight:600;font-size:13px;color:var(--faint);margin-left:6px}
+  .gmeta{margin-left:auto; font-size:12.5px; color:var(--muted);
+    display:flex; align-items:center; gap:9px; flex-wrap:wrap}
+  .gmeta .gh{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+  .gstatus{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:11.5px;
+    padding:3px 9px;border-radius:999px;white-space:nowrap}
+  .gstatus::before{content:"";width:6px;height:6px;border-radius:50%}
+  .gstatus.d{color:var(--disband);background:color-mix(in srgb,var(--disband) 14%,transparent)}
+  .gstatus.d::before{background:var(--disband)}
+  .gstatus.a{color:var(--active);background:color-mix(in srgb,var(--active) 14%,transparent)}
+  .gstatus.a::before{background:var(--active)}
 
-  .list{display:flex;flex-direction:column;gap:10px;margin-top:26px}
+  .list{display:flex;flex-direction:column;gap:8px}
   a.row{
     text-decoration:none; color:inherit;
-    display:flex; align-items:center; gap:clamp(12px,2.6vw,24px); flex-wrap:wrap;
-    background:var(--panel); border:1px solid var(--line); border-radius:16px;
-    padding:16px clamp(14px,2.4vw,22px);
+    display:flex; align-items:center; gap:clamp(11px,2.4vw,20px); flex-wrap:wrap;
+    background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:13px clamp(13px,2.2vw,20px);
     box-shadow:var(--shadow); position:relative;
-    transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    transition:transform .16s ease, border-color .16s ease, box-shadow .16s ease;
   }
   a.row:hover{transform:translateY(-2px);border-color:var(--accent);
-    box-shadow:0 2px 4px rgba(0,0,0,.05),0 18px 44px rgba(213,64,122,.14)}
+    box-shadow:0 2px 4px rgba(0,0,0,.05),0 16px 40px rgba(213,64,122,.13)}
   a.row:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-  .rank{
-    font:700 13px/1 ui-monospace,"SF Mono",Menlo,monospace; color:var(--faint);
-    width:22px; text-align:right; flex:none;
-  }
-  .main{flex:1 1 250px;min-width:0}
-  .name{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
-  .name .en{font-weight:750;font-size:clamp(17px,3vw,20px);letter-spacing:-.01em}
-  .name .ko{font-size:13px;color:var(--faint)}
-  .handle{
-    margin-top:5px; font-size:13.5px; color:var(--muted);
-    display:flex;align-items:center;gap:6px;
-  }
+  .rank{font:700 12px/1 ui-monospace,"SF Mono",Menlo,monospace; color:var(--faint);
+    width:20px; text-align:right; flex:none}
+  .main{flex:1 1 220px;min-width:0}
+  .name{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .name .en{font-weight:700;font-size:16.5px;letter-spacing:-.01em}
+  .name .ko{font-size:12.5px;color:var(--faint)}
+  .handle{margin-top:4px; font-size:13px; color:var(--muted);
+    display:flex;align-items:center;gap:5px}
   .handle .at{color:var(--accent);font-weight:600}
-  .agency{margin-top:3px;font-size:12px;color:var(--faint)}
+  .agency{margin-top:3px;font-size:11.5px;color:var(--faint)}
 
-  .meta-right{display:flex;align-items:center;gap:clamp(12px,2.4vw,22px);margin-left:auto}
-  .chip{
-    display:inline-flex;align-items:center;gap:7px;flex:none;
+  .meta-right{display:flex;align-items:center;gap:clamp(11px,2.2vw,18px);margin-left:auto}
+  .chip{display:inline-flex;align-items:center;flex:none;
     background:var(--panel-2); border:1px solid var(--line); border-radius:999px;
-    padding:6px 11px; font-size:12px; font-weight:600; color:var(--muted);
-    white-space:nowrap;
-  }
-  .chip .swatch{width:7px;height:7px}
-
-  .stat{width:132px;flex:none}
-  .num{font:800 21px/1 ui-monospace,"SF Mono",Menlo,monospace;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-  .meter{margin-top:8px;height:5px;border-radius:999px;background:var(--track);overflow:hidden}
-  .meter i{display:block;height:100%;border-radius:999px;
-    background:linear-gradient(90deg,var(--accent),color-mix(in srgb,var(--accent) 55%,#ff9ec4));
-    width:var(--w)}
-  .go{position:absolute;top:14px;right:16px;color:var(--faint);font-size:14px;opacity:0;transition:opacity .18s}
+    padding:5px 10px; font:600 11.5px/1 ui-monospace,"SF Mono",Menlo,monospace;
+    color:var(--muted); white-space:nowrap}
+  .stat2{width:82px;flex:none;text-align:right}
+  .num{font:800 18px/1 ui-monospace,"SF Mono",Menlo,monospace;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .lbl{margin-top:3px;font-size:10px;color:var(--faint);letter-spacing:.06em;text-transform:uppercase}
+  .go{position:absolute;top:12px;right:14px;color:var(--faint);font-size:13px;opacity:0;transition:opacity .16s}
   a.row:hover .go{opacity:1;color:var(--accent)}
 
-  footer{margin-top:34px;font-size:12.5px;color:var(--faint);line-height:1.6}
+  footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);
+    font-size:12.5px;color:var(--faint);line-height:1.6}
   footer b{color:var(--muted);font-weight:700}
 
-  @media (max-width:540px){
-    .stat{width:112px}
-    .meta-right{gap:12px}
-    .chip{padding:5px 9px}
+  @media (max-width:520px){
+    .gmeta{margin-left:0;width:100%}
+    .stat2{width:70px}
   }
-  @media (prefers-reduced-motion:reduce){
-    a.row,a.row:hover,.go{transition:none;transform:none}
-  }
+  @media (prefers-reduced-motion:reduce){a.row,a.row:hover,.go{transition:none;transform:none}}
   @media (prefers-reduced-motion:no-preference){
-    a.row{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
-    @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    a.row{animation:rise .45s cubic-bezier(.2,.7,.2,1) both}
+    @keyframes rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
   }
 </style>
 
 <div class="wrap">
   <header>
-    <div class="eyebrow">Instagram · followers &lt; 10,000 · バーチャル除外</div>
-    <h1>K-POP 少人数<em>ガールズグループ</em></h1>
+    <div class="eyebrow">Members · adult only · group followers &lt; 30,000</div>
+    <h1>K-POP 小規模グループ <em>メンバー公式IG</em></h1>
     <p class="sub">
-      <span><b>8</b> アカウント</span><span class="dot">·</span>
-      <span>実在メンバーのみ（バーチャル/AI除外）</span><span class="dot">·</span>
-      <span>フォロワー数=Instagram実測 <b>2026-07-08</b></span><span class="dot">·</span>
-      <span>行をタップで公式アカウントへ</span>
+      <span><b>29</b> アカウント</span><span class="dot">·</span>
+      <span><b>9</b> グループ</span><span class="dot">·</span>
+      <span>成人メンバーのみ（誕生年で確認）</span><span class="dot">·</span>
+      <span>実測 <b>2026-07-08</b></span>
     </p>
-    <div class="legend">
-      <span><i class="swatch" style="background:var(--c-predebut)"></i>プレデビュー</span>
-      <span><i class="swatch" style="background:var(--c-indie)"></i>インディー</span>
-      <span><i class="swatch" style="background:var(--c-show)"></i>番組発</span>
-      <span><i class="swatch" style="background:var(--c-disband)"></i>解散</span>
-      <span><i class="swatch" style="background:var(--c-jp)"></i>日本公式</span>
-      <span><i class="swatch" style="background:var(--c-rookie)"></i>ルーキー</span>
+    <div class="note">
+      掲載基準 = <b>①成人</b>（各人の誕生年で確認）<b>②本人の公開アカウント</b>（実在・本人性を実測照合）<b>③グループのフォロワー3万人以下</b>。<br>
+      ※3万人以下の小規模グループは、事務所がメンバー個人IGに<b>認証バッジ/公式リンクを付けない</b>のが構造的な実態のため、青バッジ付きは1件も無い。<b>解散グループ</b>＝元メンバー（GP999出場等の公人・根拠が強い）、<b>活動中グループ</b>＝本人bioで所属を明示している公開アカウント（未認証）。数値はフォロワー数（Instagram実測）。行タップで各アカウントへ。
     </div>
   </header>
 
-  <div class="list">
+  <!-- ===== 解散・元メンバー ===== -->
 
-    <a class="row" href="https://www.instagram.com/rawburn_official/" target="_blank" rel="noopener">
-      <span class="rank">01</span>
-      <div class="main">
-        <div class="name"><span class="en">RAWBURN</span></div>
-        <div class="handle"><span class="at">@</span>rawburn_official</div>
-        <div class="agency">RAW PLACE · 2026</div>
-      </div>
-      <div class="meta-right">
-        <span class="chip"><i class="swatch" style="background:var(--c-indie)"></i>インディー</span>
-        <div class="stat"><div class="num mono">1,065</div>
-          <div class="meter"><i style="--w:10.7%"></i></div></div>
-      </div>
-      <span class="go">↗</span>
+  <section class="group">
+    <a class="ghead" href="https://www.instagram.com/viv5_official/" target="_blank" rel="noopener">
+      <span class="gname">ViV<span class="gko">비브</span></span>
+      <span class="gmeta"><span class="gstatus d">解散</span><span class="gh">@viv5_official · 9,107</span></span>
     </a>
+    <div class="list">
+      <a class="row" href="https://www.instagram.com/m_yume926/" target="_blank" rel="noopener">
+        <span class="rank">01</span>
+        <div class="main"><div class="name"><span class="en">Yume</span><span class="ko">유메</span></div>
+          <div class="handle"><span class="at">@</span>m_yume926</div><div class="agency">投稿 235件</div></div>
+        <div class="meta-right"><span class="chip">2000년생</span>
+          <div class="stat2"><div class="num">15K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/all_of_dana/" target="_blank" rel="noopener">
+        <span class="rank">02</span>
+        <div class="main"><div class="name"><span class="en">Dana</span><span class="ko">한다나</span></div>
+          <div class="handle"><span class="at">@</span>all_of_dana</div><div class="agency">投稿 46件</div></div>
+        <div class="meta-right"><span class="chip">2001년생</span>
+          <div class="stat2"><div class="num">23K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/nago_mi_753/" target="_blank" rel="noopener">
+        <span class="rank">03</span>
+        <div class="main"><div class="name"><span class="en">Nagomi</span><span class="ko">나고미</span></div>
+          <div class="handle"><span class="at">@</span>nago_mi_753</div><div class="agency">投稿 25件</div></div>
+        <div class="meta-right"><span class="chip">2001년생</span>
+          <div class="stat2"><div class="num">23K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/wish0zu/" target="_blank" rel="noopener">
+        <span class="rank">04</span>
+        <div class="main"><div class="name"><span class="en">Vella</span><span class="ko">위시 · 정하영</span></div>
+          <div class="handle"><span class="at">@</span>wish0zu</div><div class="agency">投稿 27件</div></div>
+        <div class="meta-right"><span class="chip">2002년생</span>
+          <div class="stat2"><div class="num">14K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/tttzuling/" target="_blank" rel="noopener">
+        <span class="rank">05</span>
+        <div class="main"><div class="name"><span class="en">Tzuling</span><span class="ko">쯔링 · 簡紫翎</span></div>
+          <div class="handle"><span class="at">@</span>tttzuling</div><div class="agency">投稿 35件</div></div>
+        <div class="meta-right"><span class="chip">2002년생</span>
+          <div class="stat2"><div class="num">22K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+    </div>
+  </section>
 
-    <a class="row" href="https://www.instagram.com/flying9ari/" target="_blank" rel="noopener">
-      <span class="rank">02</span>
-      <div class="main">
-        <div class="name"><span class="en">flying9ari</span><span class="ko">날아라 병아리</span></div>
-        <div class="handle"><span class="at">@</span>flying9ari</div>
-        <div class="agency">KEY GRID / JTBC · 2026</div>
-      </div>
-      <div class="meta-right">
-        <span class="chip"><i class="swatch" style="background:var(--c-show)"></i>番組発</span>
-        <div class="stat"><div class="num mono">1,114</div>
-          <div class="meter"><i style="--w:11.1%"></i></div></div>
-      </div>
-      <span class="go">↗</span>
+  <section class="group">
+    <a class="ghead" href="https://www.instagram.com/3piece._.official/" target="_blank" rel="noopener">
+      <span class="gname">3piece<span class="gko">쓰리피스</span></span>
+      <span class="gmeta"><span class="gstatus d">解散</span><span class="gh">@3piece._.official · 4,792</span></span>
     </a>
+    <div class="list">
+      <a class="row" href="https://www.instagram.com/singeranso/" target="_blank" rel="noopener">
+        <span class="rank">06</span>
+        <div class="main"><div class="name"><span class="en">Soo</span><span class="ko">수 · Sohyeon</span></div>
+          <div class="handle"><span class="at">@</span>singeranso</div><div class="agency">現役シンガー · 投稿 137件</div></div>
+        <div class="meta-right"><span class="chip">1992년생</span>
+          <div class="stat2"><div class="num">18K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/leenamgang/" target="_blank" rel="noopener">
+        <span class="rank">07</span>
+        <div class="main"><div class="name"><span class="en">Iya</span><span class="ko">이야 · 남경</span></div>
+          <div class="handle"><span class="at">@</span>leenamgang</div><div class="agency">Dance Trainer/Singer · 投稿 33件</div></div>
+        <div class="meta-right"><span class="chip">1998년생</span>
+          <div class="stat2"><div class="num">521</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+    </div>
+  </section>
 
-    <a class="row" href="https://www.instagram.com/girls_archives_/" target="_blank" rel="noopener">
-      <span class="rank">03</span>
-      <div class="main">
-        <div class="name"><span class="en">Girls Archives.</span><span class="ko">걸스아카이브</span></div>
-        <div class="handle"><span class="at">@</span>girls_archives_</div>
-        <div class="agency">HYBE NEB × INCS · 2026</div>
-      </div>
-      <div class="meta-right">
-        <span class="chip"><i class="swatch" style="background:var(--c-predebut)"></i>プレデビュー</span>
-        <div class="stat"><div class="num mono">1,638</div>
-          <div class="meter"><i style="--w:16.4%"></i></div></div>
-      </div>
-      <span class="go">↗</span>
+  <section class="group">
+    <a class="ghead" href="https://www.instagram.com/hashtag_official__/" target="_blank" rel="noopener">
+      <span class="gname">Hash Tag<span class="gko">해시태그</span></span>
+      <span class="gmeta"><span class="gstatus d">解散</span><span class="gh">@hashtag_official__ · 15K</span></span>
     </a>
+    <div class="list">
+      <a class="row" href="https://www.instagram.com/hhnie.z/" target="_blank" rel="noopener">
+        <span class="rank">08</span>
+        <div class="main"><div class="name"><span class="en">Hyunji</span><span class="ko">현지 · 김현지</span></div>
+          <div class="handle"><span class="at">@</span>hhnie.z</div><div class="agency">投稿 60件</div></div>
+        <div class="meta-right"><span class="chip">1992년생</span>
+          <div class="stat2"><div class="num">11K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/s_miniyyy/" target="_blank" rel="noopener">
+        <span class="rank">09</span>
+        <div class="main"><div class="name"><span class="en">Seungmin</span><span class="ko">승민</span></div>
+          <div class="handle"><span class="at">@</span>s_miniyyy</div><div class="agency">シンガーソングライター · 投稿 45件</div></div>
+        <div class="meta-right"><span class="chip">1996년생</span>
+          <div class="stat2"><div class="num">2,144</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/9.30biny/" target="_blank" rel="noopener">
+        <span class="rank">10</span>
+        <div class="main"><div class="name"><span class="en">Subin</span><span class="ko">수빈 · 오수빈</span></div>
+          <div class="handle"><span class="at">@</span>9.30biny</div><div class="agency">投稿 96件</div></div>
+        <div class="meta-right"><span class="chip">1998년생</span>
+          <div class="stat2"><div class="num">6,839</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/sojininthecrowd/" target="_blank" rel="noopener">
+        <span class="rank">11</span>
+        <div class="main"><div class="name"><span class="en">Sojin</span><span class="ko">소진 · HANNAZE</span></div>
+          <div class="handle"><span class="at">@</span>sojininthecrowd</div><div class="agency">音楽クリエイター · 投稿 180件</div></div>
+        <div class="meta-right"><span class="chip">1999년생</span>
+          <div class="stat2"><div class="num">2,181</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/daronghada/" target="_blank" rel="noopener">
+        <span class="rank">12</span>
+        <div class="main"><div class="name"><span class="en">Dajeong</span><span class="ko">다정 · 김다정</span></div>
+          <div class="handle"><span class="at">@</span>daronghada</div><div class="agency">元メンバー · 投稿 131件</div></div>
+        <div class="meta-right"><span class="chip">1995년생</span>
+          <div class="stat2"><div class="num">22K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+    </div>
+  </section>
 
-    <a class="row" href="https://www.instagram.com/arise_byuofficial/" target="_blank" rel="noopener">
-      <span class="rank">04</span>
-      <div class="main">
-        <div class="name"><span class="en">ARISE</span><span class="ko">어라이즈</span></div>
-        <div class="handle"><span class="at">@</span>arise_byuofficial</div>
-        <div class="agency">BY-U Entertainment · 2026</div>
-      </div>
-      <div class="meta-right">
-        <span class="chip"><i class="swatch" style="background:var(--c-predebut)"></i>プレデビュー</span>
-        <div class="stat"><div class="num mono">2,272</div>
-          <div class="meter"><i style="--w:22.7%"></i></div></div>
-      </div>
-      <span class="go">↗</span>
+  <section class="group">
+    <a class="ghead" href="https://www.instagram.com/followplayback/" target="_blank" rel="noopener">
+      <span class="gname">PLAYBACK<span class="gko">플레이백</span></span>
+      <span class="gmeta"><span class="gstatus d">活動休止</span><span class="gh">@followplayback · 18K</span></span>
     </a>
+    <div class="list">
+      <a class="row" href="https://www.instagram.com/ggbaewl_/" target="_blank" rel="noopener">
+        <span class="rank">13</span>
+        <div class="main"><div class="name"><span class="en">Woolim</span><span class="ko">우림 · 황우림</span></div>
+          <div class="handle"><span class="at">@</span>ggbaewl_</div><div class="agency">投稿 584件</div></div>
+        <div class="meta-right"><span class="chip">1996년생</span>
+          <div class="stat2"><div class="num">49K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/yunjilee_/" target="_blank" rel="noopener">
+        <span class="rank">14</span>
+        <div class="main"><div class="name"><span class="en">Yunji</span><span class="ko">윤지 · 이윤지</span></div>
+          <div class="handle"><span class="at">@</span>yunjilee_</div><div class="agency">投稿 89件</div></div>
+        <div class="meta-right"><span class="chip">1992년생</span>
+          <div class="stat2"><div class="num">3,710</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/chae2_oh/" target="_blank" rel="noopener">
+        <span class="rank">15</span>
+        <div class="main"><div class="name"><span class="en">Chaeyi</span><span class="ko">오채이 · 女優</span></div>
+          <div class="handle"><span class="at">@</span>chae2_oh</div><div class="agency">現女優 · 投稿 401件</div></div>
+        <div class="meta-right"><span class="chip">1994년생</span>
+          <div class="stat2"><div class="num">22K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/eunjiniayo_/" target="_blank" rel="noopener">
+        <span class="rank">16</span>
+        <div class="main"><div class="name"><span class="en">Eunjin</span><span class="ko">은진 · 마은진</span></div>
+          <div class="handle"><span class="at">@</span>eunjiniayo_</div><div class="agency">投稿 16件</div></div>
+        <div class="meta-right"><span class="chip">1997년생</span>
+          <div class="stat2"><div class="num">9,502</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+    </div>
+  </section>
 
-    <a class="row" href="https://www.instagram.com/3piece._.official/" target="_blank" rel="noopener">
-      <span class="rank">05</span>
-      <div class="main">
-        <div class="name"><span class="en">3piece</span><span class="ko">쓰리피스</span></div>
-        <div class="handle"><span class="at">@</span>3piece._.official</div>
-        <div class="agency">SW Entertainment · 2024 · 解散</div>
-      </div>
-      <div class="meta-right">
-        <span class="chip"><i class="swatch" style="background:var(--c-disband)"></i>解散</span>
-        <div class="stat"><div class="num mono">4,792</div>
-          <div class="meter"><i style="--w:47.9%"></i></div></div>
-      </div>
-      <span class="go">↗</span>
+  <section class="group">
+    <a class="ghead" href="https://www.instagram.com/blingbling_new/" target="_blank" rel="noopener">
+      <span class="gname">Bling Bling<span class="gko">블링블링</span></span>
+      <span class="gmeta"><span class="gstatus d">解散</span><span class="gh">@blingbling_new · 25K</span></span>
     </a>
+    <div class="list">
+      <a class="row" href="https://www.instagram.com/cha_juhy_n/" target="_blank" rel="noopener">
+        <span class="rank">17</span>
+        <div class="main"><div class="name"><span class="en">Juhyun</span><span class="ko">주현 · 차주현</span></div>
+          <div class="handle"><span class="at">@</span>cha_juhy_n</div><div class="agency">公式投稿がハンドル明記 · 投稿 43件</div></div>
+        <div class="meta-right"><span class="chip">2000년생</span>
+          <div class="stat2"><div class="num">3,067</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/_jieun0303/" target="_blank" rel="noopener">
+        <span class="rank">18</span>
+        <div class="main"><div class="name"><span class="en">Jieun</span><span class="ko">지은 · 최지은</span></div>
+          <div class="handle"><span class="at">@</span>_jieun0303</div><div class="agency">投稿 6件</div></div>
+        <div class="meta-right"><span class="chip">2001년생</span>
+          <div class="stat2"><div class="num">2,823</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/mar__ri.n/" target="_blank" rel="noopener">
+        <span class="rank">19</span>
+        <div class="main"><div class="name"><span class="en">Marin</span><span class="ko">마린 · 日本</span></div>
+          <div class="handle"><span class="at">@</span>mar__ri.n</div><div class="agency">公式投稿がハンドル明記 · 投稿 50件</div></div>
+        <div class="meta-right"><span class="chip">2001년생</span>
+          <div class="stat2"><div class="num">3,208</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/i_you_bin/" target="_blank" rel="noopener">
+        <span class="rank">20</span>
+        <div class="main"><div class="name"><span class="en">Yubin</span><span class="ko">유빈 · 김유빈</span></div>
+          <div class="handle"><span class="at">@</span>i_you_bin</div><div class="agency">投稿 57件</div></div>
+        <div class="meta-right"><span class="chip">2002년생</span>
+          <div class="stat2"><div class="num">3,911</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+    </div>
+  </section>
 
-    <a class="row" href="https://www.instagram.com/unicode.xnet.japan/" target="_blank" rel="noopener">
-      <span class="rank">06</span>
-      <div class="main">
-        <div class="name"><span class="en">UNICODE JAPAN</span><span class="ko">유니코드</span></div>
-        <div class="handle"><span class="at">@</span>unicode.xnet.japan</div>
-        <div class="agency">Double X Entertainment · 日本公式</div>
-      </div>
-      <div class="meta-right">
-        <span class="chip"><i class="swatch" style="background:var(--c-jp)"></i>日本公式</span>
-        <div class="stat"><div class="num mono">9,097</div>
-          <div class="meter"><i style="--w:91%"></i></div></div>
-      </div>
-      <span class="go">↗</span>
+  <section class="group">
+    <a class="ghead" href="https://www.instagram.com/official_majors_ansent/" target="_blank" rel="noopener">
+      <span class="gname">MAJORS<span class="gko">메이져스</span></span>
+      <span class="gmeta"><span class="gstatus d">解散</span><span class="gh">@official_majors_ansent · 25K</span></span>
     </a>
+    <div class="list">
+      <a class="row" href="https://www.instagram.com/a_hzosmo/" target="_blank" rel="noopener">
+        <span class="rank">21</span>
+        <div class="main"><div class="name"><span class="en">Aki</span><span class="ko">아키 · 장민주</span></div>
+          <div class="handle"><span class="at">@</span>a_hzosmo</div><div class="agency">2025年も活動 · 投稿 309件</div></div>
+        <div class="meta-right"><span class="chip">2001년생</span>
+          <div class="stat2"><div class="num">20K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/wonxxjiyu/" target="_blank" rel="noopener">
+        <span class="rank">22</span>
+        <div class="main"><div class="name"><span class="en">Bian</span><span class="ko">비안 · 유지원</span></div>
+          <div class="handle"><span class="at">@</span>wonxxjiyu</div><div class="agency">公式がタグ · 現役活動 · 投稿 258件</div></div>
+        <div class="meta-right"><span class="chip">2001년생</span>
+          <div class="stat2"><div class="num">148K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/limmmiy/" target="_blank" rel="noopener">
+        <span class="rank">23</span>
+        <div class="main"><div class="name"><span class="en">Shinye</span><span class="ko">신예 · 감예림</span></div>
+          <div class="handle"><span class="at">@</span>limmmiy</div><div class="agency">投稿 157件</div></div>
+        <div class="meta-right"><span class="chip">2004년생</span>
+          <div class="stat2"><div class="num">16K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+    </div>
+  </section>
 
-    <a class="row" href="https://www.instagram.com/viv5_official/" target="_blank" rel="noopener">
-      <span class="rank">07</span>
-      <div class="main">
-        <div class="name"><span class="en">ViV</span><span class="ko">비브</span></div>
-        <div class="handle"><span class="at">@</span>viv5_official</div>
-        <div class="agency">EVA Entertainment Korea · 2024 · 解散</div>
-      </div>
-      <div class="meta-right">
-        <span class="chip"><i class="swatch" style="background:var(--c-disband)"></i>解散</span>
-        <div class="stat"><div class="num mono">9,107</div>
-          <div class="meter"><i style="--w:91.1%"></i></div></div>
-      </div>
-      <span class="go">↗</span>
+  <!-- ===== 活動中・本人公開アカウント ===== -->
+
+  <section class="group">
+    <a class="ghead" href="https://www.instagram.com/mprism_official/" target="_blank" rel="noopener">
+      <span class="gname">M.prism<span class="gko">엠프리즘</span></span>
+      <span class="gmeta"><span class="gstatus a">活動中</span><span class="gh">@mprism_official · 10K</span></span>
     </a>
+    <div class="list">
+      <a class="row" href="https://www.instagram.com/cv39chan__/" target="_blank" rel="noopener">
+        <span class="rank">24</span>
+        <div class="main"><div class="name"><span class="en">Miku</span><span class="ko">미쿠</span></div>
+          <div class="handle"><span class="at">@</span>cv39chan__</div><div class="agency">bioで所属明示 · 投稿 204件</div></div>
+        <div class="meta-right"><span class="chip">2002년생</span>
+          <div class="stat2"><div class="num">2,071</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/windy_y_day/" target="_blank" rel="noopener">
+        <span class="rank">25</span>
+        <div class="main"><div class="name"><span class="en">Windy</span><span class="ko">윈디 · 박진주</span></div>
+          <div class="handle"><span class="at">@</span>windy_y_day</div><div class="agency">bioで所属明示 · 投稿 75件</div></div>
+        <div class="meta-right"><span class="chip">2000년생</span>
+          <div class="stat2"><div class="num">6,539</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/queen_kyrin/" target="_blank" rel="noopener">
+        <span class="rank">26</span>
+        <div class="main"><div class="name"><span class="en">Kyrin</span><span class="ko">카이린 · 박금주</span></div>
+          <div class="handle"><span class="at">@</span>queen_kyrin</div><div class="agency">bioで所属明示 · 投稿 157件</div></div>
+        <div class="meta-right"><span class="chip">2001년생</span>
+          <div class="stat2"><div class="num">16K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+    </div>
+  </section>
 
-    <a class="row" href="https://www.instagram.com/udtt._.official/" target="_blank" rel="noopener">
-      <span class="rank">08</span>
-      <div class="main">
-        <div class="name"><span class="en">UDTT</span><span class="ko">우당탕탕 소녀단</span></div>
-        <div class="handle"><span class="at">@</span>udtt._.official</div>
-        <div class="agency">SW Entertainment · 2025</div>
-      </div>
-      <div class="meta-right">
-        <span class="chip"><i class="swatch" style="background:var(--c-rookie)"></i>ルーキー</span>
-        <div class="stat"><div class="num mono">9,194</div>
-          <div class="meter"><i style="--w:91.9%"></i></div></div>
-      </div>
-      <span class="go">↗</span>
+  <section class="group">
+    <a class="ghead" href="https://www.instagram.com/i.mond_official/" target="_blank" rel="noopener">
+      <span class="gname">I:MOND<span class="gko">아이몬드</span></span>
+      <span class="gmeta"><span class="gstatus a">活動中</span><span class="gh">@i.mond_official · 13K</span></span>
     </a>
+    <div class="list">
+      <a class="row" href="https://www.instagram.com/2_seol_h/" target="_blank" rel="noopener">
+        <span class="rank">27</span>
+        <div class="main"><div class="name"><span class="en">E-Seol</span><span class="ko">이설 · 이설현</span></div>
+          <div class="handle"><span class="at">@</span>2_seol_h</div><div class="agency">bioが公式グループ垢をリンク · 投稿 65件</div></div>
+        <div class="meta-right"><span class="chip">1998년생</span>
+          <div class="stat2"><div class="num">14K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+    </div>
+  </section>
 
-  </div>
+  <section class="group">
+    <a class="ghead" href="https://www.instagram.com/udtt._.official/" target="_blank" rel="noopener">
+      <span class="gname">UDTT<span class="gko">우당탕탕소녀단</span></span>
+      <span class="gmeta"><span class="gstatus a">活動中</span><span class="gh">@udtt._.official · 9,194</span></span>
+    </a>
+    <div class="list">
+      <a class="row" href="https://www.instagram.com/arai_risako_67/" target="_blank" rel="noopener">
+        <span class="rank">28</span>
+        <div class="main"><div class="name"><span class="en">Risako</span><span class="ko">리사코 · 新井理沙子</span></div>
+          <div class="handle"><span class="at">@</span>arai_risako_67</div><div class="agency">実名一致 · 投稿 124件</div></div>
+        <div class="meta-right"><span class="chip">1997년생</span>
+          <div class="stat2"><div class="num">10K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+      <a class="row" href="https://www.instagram.com/luyuting217/" target="_blank" rel="noopener">
+        <span class="rank">29</span>
+        <div class="main"><div class="name"><span class="en">Lu Yuting</span><span class="ko">우정 · 陆雨婷</span></div>
+          <div class="handle"><span class="at">@</span>luyuting217</div><div class="agency">実名一致 · 投稿 1,256件</div></div>
+        <div class="meta-right"><span class="chip">2005년생</span>
+          <div class="stat2"><div class="num">48K</div><div class="lbl">followers</div></div></div>
+        <span class="go">↗</span>
+      </a>
+    </div>
+  </section>
 
   <footer>
-    ハンドルの <b>_</b> ・ドットは1文字違いで別垢。上記はそのまま Social DL に貼れる正確形。<br>
-    DL登録は新規＝<b>posts + reels のみON</b>（足跡なし）。stories / highlights は検証モーダル経由。
+    <b>除外した例</b>（透明性のため）: Sua/Hash Tag（`@y.__sua` 非公開で確認不可）、UNICODE Erin・Mio（本人垢だが誕生年未確認＝成人を確認できず）、Bling Bling Narin（旧垢が第三者に取得済み）、他 削除済/乗っ取り/投稿消去 数名。<br>
+    ハンドルの <b>_</b> ・ドットは1文字違いで別人。上記はそのまま Social DL に貼れる正確形。DL登録は新規＝<b>posts + reels のみON</b>（足跡なし）。
   </footer>
 </div>
