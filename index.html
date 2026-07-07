@@ -4,7 +4,7 @@
     --bg:#f4f3f7; --panel:#ffffff; --panel-2:#faf9fc;
     --text:#191722; --muted:#6d6a7a; --faint:#9a97a8; --line:#e7e4ee;
     --accent:#d5407a; --accent-soft:rgba(213,64,122,.12); --track:#ece9f2;
-    --c-virtual:#2f97a8; --c-predebut:#3f9e63; --c-indie:#7d5fe0;
+    --c-predebut:#3f9e63; --c-indie:#7d5fe0;
     --c-show:#4a7fe0; --c-disband:#b78a34; --c-jp:#d55f92; --c-rookie:#8f8aa0;
     --shadow:0 1px 2px rgba(20,16,34,.05), 0 10px 30px rgba(20,16,34,.06);
   }
@@ -13,7 +13,7 @@
       --bg:#0e0d13; --panel:#17151e; --panel-2:#1d1a25;
       --text:#ece9f3; --muted:#9a95a8; --faint:#6e6a7c; --line:#272334;
       --accent:#ff5e97; --accent-soft:rgba(255,94,151,.14); --track:#241f30;
-      --c-virtual:#43c0d4; --c-predebut:#5cc282; --c-indie:#a184f2;
+      --c-predebut:#5cc282; --c-indie:#a184f2;
       --c-show:#6b97f0; --c-disband:#d0a24c; --c-jp:#ef82ac; --c-rookie:#b0aac0;
       --shadow:0 1px 2px rgba(0,0,0,.3), 0 14px 40px rgba(0,0,0,.4);
     }
@@ -22,7 +22,7 @@
     --bg:#f4f3f7; --panel:#ffffff; --panel-2:#faf9fc;
     --text:#191722; --muted:#6d6a7a; --faint:#9a97a8; --line:#e7e4ee;
     --accent:#d5407a; --accent-soft:rgba(213,64,122,.12); --track:#ece9f2;
-    --c-virtual:#2f97a8; --c-predebut:#3f9e63; --c-indie:#7d5fe0;
+    --c-predebut:#3f9e63; --c-indie:#7d5fe0;
     --c-show:#4a7fe0; --c-disband:#b78a34; --c-jp:#d55f92; --c-rookie:#8f8aa0;
     --shadow:0 1px 2px rgba(20,16,34,.05), 0 10px 30px rgba(20,16,34,.06);
   }
@@ -30,7 +30,7 @@
     --bg:#0e0d13; --panel:#17151e; --panel-2:#1d1a25;
     --text:#ece9f3; --muted:#9a95a8; --faint:#6e6a7c; --line:#272334;
     --accent:#ff5e97; --accent-soft:rgba(255,94,151,.14); --track:#241f30;
-    --c-virtual:#43c0d4; --c-predebut:#5cc282; --c-indie:#a184f2;
+    --c-predebut:#5cc282; --c-indie:#a184f2;
     --c-show:#6b97f0; --c-disband:#d0a24c; --c-jp:#ef82ac; --c-rookie:#b0aac0;
     --shadow:0 1px 2px rgba(0,0,0,.3), 0 14px 40px rgba(0,0,0,.4);
   }
@@ -45,7 +45,6 @@
   }
   .mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
 
-  /* header */
   header{margin-bottom:clamp(22px,4vw,36px)}
   .eyebrow{
     font:600 12px/1 ui-monospace,"SF Mono",Menlo,monospace;
@@ -65,7 +64,6 @@
   .sub b{color:var(--text);font-weight:700}
   .sub .dot{color:var(--faint)}
 
-  /* legend */
   .legend{
     display:flex; flex-wrap:wrap; gap:8px 16px; margin-top:20px;
     padding-top:18px; border-top:1px solid var(--line);
@@ -74,7 +72,6 @@
   .legend span{display:inline-flex;align-items:center;gap:7px}
   .swatch{width:8px;height:8px;border-radius:50%;flex:none}
 
-  /* list */
   .list{display:flex;flex-direction:column;gap:10px;margin-top:26px}
   a.row{
     text-decoration:none; color:inherit;
@@ -113,27 +110,12 @@
 
   .stat{width:132px;flex:none}
   .num{font:800 21px/1 ui-monospace,"SF Mono",Menlo,monospace;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-  .num small{font-size:11px;font-weight:600;color:var(--faint);letter-spacing:.04em;margin-left:5px}
   .meter{margin-top:8px;height:5px;border-radius:999px;background:var(--track);overflow:hidden}
   .meter i{display:block;height:100%;border-radius:999px;
     background:linear-gradient(90deg,var(--accent),color-mix(in srgb,var(--accent) 55%,#ff9ec4));
     width:var(--w)}
   .go{position:absolute;top:14px;right:16px;color:var(--faint);font-size:14px;opacity:0;transition:opacity .18s}
   a.row:hover .go{opacity:1;color:var(--accent)}
-
-  /* unverified */
-  .unver{margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
-  .unver h2{margin:0 0 4px;font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--muted)}
-  .unver p{margin:0 0 14px;font-size:12.5px;color:var(--faint);line-height:1.5}
-  .unrow{display:flex;flex-wrap:wrap;gap:8px}
-  a.unchip{
-    text-decoration:none; display:inline-flex;align-items:center;gap:7px;
-    background:var(--panel); border:1px dashed var(--line); border-radius:10px;
-    padding:8px 12px; font-size:13px; color:var(--muted);
-    transition:border-color .15s,color .15s;
-  }
-  a.unchip:hover{border-color:var(--accent);color:var(--accent)}
-  a.unchip .mono{font-size:12.5px}
 
   footer{margin-top:34px;font-size:12.5px;color:var(--faint);line-height:1.6}
   footer b{color:var(--muted);font-weight:700}
@@ -154,16 +136,15 @@
 
 <div class="wrap">
   <header>
-    <div class="eyebrow">Instagram · followers &lt; 10,000</div>
+    <div class="eyebrow">Instagram · followers &lt; 10,000 · バーチャル除外</div>
     <h1>K-POP 少人数<em>ガールズグループ</em></h1>
     <p class="sub">
-      <span><b>11</b> アカウント</span><span class="dot">·</span>
-      <span>全て 1万人以下</span><span class="dot">·</span>
+      <span><b>8</b> アカウント</span><span class="dot">·</span>
+      <span>実在メンバーのみ（バーチャル/AI除外）</span><span class="dot">·</span>
       <span>フォロワー数=Instagram実測 <b>2026-07-08</b></span><span class="dot">·</span>
       <span>行をタップで公式アカウントへ</span>
     </p>
     <div class="legend">
-      <span><i class="swatch" style="background:var(--c-virtual)"></i>バーチャル</span>
       <span><i class="swatch" style="background:var(--c-predebut)"></i>プレデビュー</span>
       <span><i class="swatch" style="background:var(--c-indie)"></i>インディー</span>
       <span><i class="swatch" style="background:var(--c-show)"></i>番組発</span>
@@ -175,38 +156,8 @@
 
   <div class="list">
 
-    <a class="row" href="https://www.instagram.com/ixia.offixial/" target="_blank" rel="noopener">
-      <span class="rank">01</span>
-      <div class="main">
-        <div class="name"><span class="en">IXIA</span><span class="ko">아이시아</span></div>
-        <div class="handle"><span class="at">@</span>ixia.offixial</div>
-        <div class="agency">MEGAMETA · 2025</div>
-      </div>
-      <div class="meta-right">
-        <span class="chip"><i class="swatch" style="background:var(--c-virtual)"></i>バーチャル</span>
-        <div class="stat"><div class="num">149</div>
-          <div class="meter"><i style="--w:1.5%"></i></div></div>
-      </div>
-      <span class="go">↗</span>
-    </a>
-
-    <a class="row" href="https://www.instagram.com/girlz_one_official/" target="_blank" rel="noopener">
-      <span class="rank">02</span>
-      <div class="main">
-        <div class="name"><span class="en">GIRLZ ONE</span><span class="ko">걸즈원</span></div>
-        <div class="handle"><span class="at">@</span>girlz_one_official</div>
-        <div class="agency">TWIN VERSE · 2026</div>
-      </div>
-      <div class="meta-right">
-        <span class="chip"><i class="swatch" style="background:var(--c-virtual)"></i>バーチャル</span>
-        <div class="stat"><div class="num">334</div>
-          <div class="meter"><i style="--w:3.3%"></i></div></div>
-      </div>
-      <span class="go">↗</span>
-    </a>
-
     <a class="row" href="https://www.instagram.com/rawburn_official/" target="_blank" rel="noopener">
-      <span class="rank">03</span>
+      <span class="rank">01</span>
       <div class="main">
         <div class="name"><span class="en">RAWBURN</span></div>
         <div class="handle"><span class="at">@</span>rawburn_official</div>
@@ -221,7 +172,7 @@
     </a>
 
     <a class="row" href="https://www.instagram.com/flying9ari/" target="_blank" rel="noopener">
-      <span class="rank">04</span>
+      <span class="rank">02</span>
       <div class="main">
         <div class="name"><span class="en">flying9ari</span><span class="ko">날아라 병아리</span></div>
         <div class="handle"><span class="at">@</span>flying9ari</div>
@@ -236,7 +187,7 @@
     </a>
 
     <a class="row" href="https://www.instagram.com/girls_archives_/" target="_blank" rel="noopener">
-      <span class="rank">05</span>
+      <span class="rank">03</span>
       <div class="main">
         <div class="name"><span class="en">Girls Archives.</span><span class="ko">걸스아카이브</span></div>
         <div class="handle"><span class="at">@</span>girls_archives_</div>
@@ -251,7 +202,7 @@
     </a>
 
     <a class="row" href="https://www.instagram.com/arise_byuofficial/" target="_blank" rel="noopener">
-      <span class="rank">06</span>
+      <span class="rank">04</span>
       <div class="main">
         <div class="name"><span class="en">ARISE</span><span class="ko">어라이즈</span></div>
         <div class="handle"><span class="at">@</span>arise_byuofficial</div>
@@ -265,23 +216,8 @@
       <span class="go">↗</span>
     </a>
 
-    <a class="row" href="https://www.instagram.com/girlsreverse.official/" target="_blank" rel="noopener">
-      <span class="rank">07</span>
-      <div class="main">
-        <div class="name"><span class="en">FE:VERSE</span><span class="ko">피버스</span></div>
-        <div class="handle"><span class="at">@</span>girlsreverse.official</div>
-        <div class="agency">Kakao Entertainment · 2023</div>
-      </div>
-      <div class="meta-right">
-        <span class="chip"><i class="swatch" style="background:var(--c-virtual)"></i>バーチャル</span>
-        <div class="stat"><div class="num mono">3,945</div>
-          <div class="meter"><i style="--w:39.5%"></i></div></div>
-      </div>
-      <span class="go">↗</span>
-    </a>
-
     <a class="row" href="https://www.instagram.com/3piece._.official/" target="_blank" rel="noopener">
-      <span class="rank">08</span>
+      <span class="rank">05</span>
       <div class="main">
         <div class="name"><span class="en">3piece</span><span class="ko">쓰리피스</span></div>
         <div class="handle"><span class="at">@</span>3piece._.official</div>
@@ -296,7 +232,7 @@
     </a>
 
     <a class="row" href="https://www.instagram.com/unicode.xnet.japan/" target="_blank" rel="noopener">
-      <span class="rank">09</span>
+      <span class="rank">06</span>
       <div class="main">
         <div class="name"><span class="en">UNICODE JAPAN</span><span class="ko">유니코드</span></div>
         <div class="handle"><span class="at">@</span>unicode.xnet.japan</div>
@@ -311,7 +247,7 @@
     </a>
 
     <a class="row" href="https://www.instagram.com/viv5_official/" target="_blank" rel="noopener">
-      <span class="rank">10</span>
+      <span class="rank">07</span>
       <div class="main">
         <div class="name"><span class="en">ViV</span><span class="ko">비브</span></div>
         <div class="handle"><span class="at">@</span>viv5_official</div>
@@ -326,7 +262,7 @@
     </a>
 
     <a class="row" href="https://www.instagram.com/udtt._.official/" target="_blank" rel="noopener">
-      <span class="rank">11</span>
+      <span class="rank">08</span>
       <div class="main">
         <div class="name"><span class="en">UDTT</span><span class="ko">우당탕탕 소녀단</span></div>
         <div class="handle"><span class="at">@</span>udtt._.official</div>
@@ -340,16 +276,6 @@
       <span class="go">↗</span>
     </a>
 
-  </div>
-
-  <div class="unver">
-    <h2>未検証（3件）</h2>
-    <p>og:description が取得できず、実在／公開状態が確認できなかった候補。リンクは開けるが数値は未確認。</p>
-    <div class="unrow">
-      <a class="unchip" href="https://www.instagram.com/midway.label.savvvy/" target="_blank" rel="noopener">SAVVVY <span class="mono">@midway.label.savvvy</span></a>
-      <a class="unchip" href="https://www.instagram.com/obzet_official/" target="_blank" rel="noopener">OBZET <span class="mono">@obzet_official</span></a>
-      <a class="unchip" href="https://www.instagram.com/purplebeck_official/" target="_blank" rel="noopener">PURPLEBECK <span class="mono">@purplebeck_official</span></a>
-    </div>
   </div>
 
   <footer>
